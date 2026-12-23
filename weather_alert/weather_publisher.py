@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Aruto Katsuno
+# SPDX-License-Identifier: BSD-3-Clause
+
 import json
 import urllib.request
 import rclpy

@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Aruto Katsuno
+# SPDX-License-Identifier: BSD-3-Clause
+
 from launch import LaunchDescription
 from launch.actions import DeclareLaunchArgument
 from launch.substitutions import LaunchConfiguration
