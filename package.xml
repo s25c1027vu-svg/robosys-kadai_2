@@ -3,7 +3,7 @@
 <package format="3">
   <name>weather_alert</name>
   <version>0.0.0</version>
-  <description>TODO: Package description</description>
+  <description>TWeather and disaster alert ROS 2 package</description>
   <maintainer email="s25C1027vu@chibatech.ac.jp">alto</maintainer>
   <license>BSD-3-Clause</license>
 

@@ -31,42 +31,43 @@
 ## 必要環境
 - ROS 2 Jazzy
 - Python 3（標準ライブラリ `urllib.request`, `json` のみ使用）
+- Ubuntu 24.04
 
 ## ビルド方法
 
 ROS 2 ワークスペースの `src` ディレクトリに本パッケージを配置し、ビルドします。
 
 ```bash
-cd ~/ros2_ws
-colcon build --packages-select weather_alert
-source install/setup.bash
+$ cd ~/ros2_ws
+$ colcon build --packages-select weather_alert
+$ source install/setup.bash
 ```
 
 ## 実行方法
 
-### Launch ファイルでまとめて起動（推奨）
+### Launch ファイルでまとめて起動
 
 ```bash
 # 通常の起動（東京都・60秒間隔で気象庁データを取得）
-ros2 launch weather_alert weather_alert.launch.py
+$ ros2 launch weather_alert weather_alert.launch.py
 
 # 地域コードや間隔を指定して起動（例：千葉県・300秒間隔）
-ros2 launch weather_alert weather_alert.launch.py area_code:=120000 period_sec:=300.0
+$ ros2 launch weather_alert weather_alert.launch.py area_code:=120000 period_sec:=300.0
 
 # テスト用モックデータで起動（2秒間隔）
-ros2 launch weather_alert weather_alert.launch.py use_mock:=true period_sec:=2.0
+$ ros2 launch weather_alert weather_alert.launch.py use_mock:=true period_sec:=2.0
 ```
 
 ### ノードを個別に起動する場合
 
 ```bash
 # ターミナル1（配信ノード）
-source ~/ros2_ws/install/setup.bash
-ros2 run weather_alert weather_publisher --ros-args -p use_mock:=true -p period_sec:=2.0
+$ source ~/ros2_ws/install/setup.bash
+$ ros2 run weather_alert weather_publisher --ros-args -p use_mock:=true -p period_sec:=2.0
 
 # ターミナル2（通知ノード）
-source ~/ros2_ws/install/setup.bash
-ros2 run weather_alert alert_notifier
+$ source ~/ros2_ws/install/setup.bash
+$ ros2 run weather_alert alert_notifier
 ```
 
 ## テスト
@@ -74,7 +75,7 @@ ros2 run weather_alert alert_notifier
 モックモードを使用して、ビルドからノード起動・トピック通信までを自動テストできます。
 
 ```bash
-bash -xv ~/ros2_ws/src/weather_alert/test/test.bash
+$ bash -xv ~/ros2_ws/src/weather_alert/test/test.bash
 ```
 
 ## データの出典・注意事項
