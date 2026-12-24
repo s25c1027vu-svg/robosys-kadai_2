@@ -31,6 +31,7 @@ setup(
     entry_points={
         'console_scripts': [
             'weather_publisher = weather_alert.weather_publisher:main',
+            'train_publisher = weather_alert.train_publisher:main',
             'alert_notifier = weather_alert.alert_notifier:main',
         ],
     },
