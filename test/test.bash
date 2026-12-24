@@ -1,7 +1,7 @@
+#!/bin/bash
 # SPDX-FileCopyrightText: 2026 Aruto Katsuno
 # SPDX-License-Identifier: BSD-3-Clause
 
-#!/bin/bash
 
 dir=~
 [ "$1" != "" ] && dir="$1"

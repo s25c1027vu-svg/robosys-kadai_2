@@ -21,7 +21,7 @@ setup(
     zip_safe=True,
     maintainer='alto',
     maintainer_email='s25C1027vu@chibatech.ac.jp',
-    description='TODO: Package description',
+    description='Weather, disaster alert, and train status ROS 2 package',
     license='BSD-3-Clause',
     extras_require={
         'test': [
